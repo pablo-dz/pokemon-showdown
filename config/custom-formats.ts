@@ -27,6 +27,26 @@ export const Formats: FormatList = [
 ],
     },
 
+
+{
+    name: "[Gen 9] Ultimate Mega Only",
+    mod: 'gen9',
+    gameType: 'singles',
+    rated: false,
+    searchShow: false,
+    challengeShow: true,
+    tournamentShow: true,
+    ruleset: [
+        '[Gen 9] Ultimate Free Singles',
+        '!Ultimate Dynamax Mod',
+        'Dynamax Clause',
+        'Z-Move Clause',
+        'CFZ Clause',
+        'Terastal Clause',
+    ],
+},
+
+
     {
         name: "[Gen 9] Ultimate Free Doubles",
         mod: 'gen9',
