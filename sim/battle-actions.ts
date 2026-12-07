@@ -1925,6 +1925,9 @@ export class BattleActions {
 	// ==================================================================
 
 	canMegaEvo(pokemon: Pokemon) {
+		if (this.battle.ruleTable.has('ultimatenomega')) {
+    		return null;
+		}
 		const species = pokemon.baseSpecies;
 		const altForme = species.otherFormes && this.dex.species.get(species.otherFormes[0]);
 		const item = pokemon.getItem();
@@ -1946,6 +1949,9 @@ export class BattleActions {
 	}
 
 	canUltraBurst(pokemon: Pokemon) {
+		if (this.battle.ruleTable.has('ultimatenoultraburst')) {
+    return null;
+}
 		if (['Necrozma-Dawn-Wings', 'Necrozma-Dusk-Mane'].includes(pokemon.baseSpecies.name) &&
 			pokemon.getItem().id === 'ultranecroziumz') {
 			return "Necrozma-Ultra";

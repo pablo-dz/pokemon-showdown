@@ -594,6 +594,8 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		spritenum: 41,
 		onSwitchInPriority: -1,
 		onSwitchIn(pokemon) {
+			if (this.ruleTable.has('ultimatenoprimal')) return;
+
 			if (pokemon.isActive && pokemon.baseSpecies.name === 'Kyogre' && !pokemon.transformed) {
 				pokemon.formeChange('Kyogre-Primal', this.effect, true);
 			}
@@ -5196,6 +5198,8 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		spritenum: 390,
 		onSwitchInPriority: -1,
 		onSwitchIn(pokemon) {
+			if (this.ruleTable.has('ultimatenoprimal')) return;
+
 			if (pokemon.isActive && pokemon.baseSpecies.name === 'Groudon' && !pokemon.transformed) {
 				pokemon.formeChange('Groudon-Primal', this.effect, true);
 			}

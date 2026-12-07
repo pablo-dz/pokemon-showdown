@@ -12,6 +12,45 @@ export const Rulesets: import('../sim/dex-formats').FormatDataTable = {
     name: 'Ultimate Dynamax Mod',
     desc: 'Enables Dynamax and Gigantamax in Generation 9.',
 	},
+	ultimatenomega: {
+    effectType: 'Rule',
+    name: 'Ultimate No Mega',
+    desc: "Disables Mega Evolution",
+    onBegin() {
+        this.add('rule', 'Ultimate No Mega: Mega Evolution is disabled');
+    },
+},
+
+ultimatenoprimal: {
+    effectType: 'Rule',
+    name: 'Ultimate No Primal',
+    desc: "Disables Primal Reversion",
+    onBegin() {
+        this.add('rule', 'Ultimate No Primal: Primal Reversion is disabled');
+    },
+},
+
+ultimatenoultraburst: {
+    effectType: 'Rule',
+    name: 'Ultimate No Ultra Burst',
+    desc: "Disables Ultra Burst",
+    onBegin() {
+        this.add('rule', 'Ultimate No Ultra Burst: Ultra Burst is disabled');
+    },
+},
+
+ultimatenozmoves: {
+    effectType: 'Rule',
+    name: 'Ultimate No Z-Moves',
+    desc: "Disables Z-Moves without banning Z-Crystals",
+    ruleset: ['CFZ Clause'],
+    onBegin() {
+        for (const side of this.sides) {
+            side.zMoveUsed = true;
+        }
+        this.add('rule', 'Ultimate No Z-Moves: Z-Moves are disabled');
+    },
+},
 
 	standardag: {
 		effectType: 'ValidatorRule',
