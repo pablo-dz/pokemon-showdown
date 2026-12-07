@@ -7,6 +7,11 @@ export const Rulesets: import('../sim/dex-formats').FormatDataTable = {
 
 	// Rulesets
 	///////////////////////////////////////////////////////////////////
+	ultimatedynamaxmod: {
+    effectType: 'Rule',
+    name: 'Ultimate Dynamax Mod',
+    desc: 'Enables Dynamax and Gigantamax in Generation 9.',
+	},
 
 	standardag: {
 		effectType: 'ValidatorRule',
